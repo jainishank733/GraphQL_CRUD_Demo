@@ -12,7 +12,6 @@ public class AppDbContext : DbContext
 public class Product
 {
     public int Id { get; set; }
-    public string Name { get; set; } = null!;       // keep string, no max needed
-    public double Price { get; set; }               // change decimal -> double
+    public string Name { get; set; } = null!;
+    public double Price { get; set; }
 }
-

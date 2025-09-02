@@ -1,4 +1,4 @@
-using GraphQL_CRUD_Demo; // your namespace
+using GraphQL_CRUD_Demo;
 using HotChocolate;
 using HotChocolate.AspNetCore;
 using Microsoft.EntityFrameworkCore;
@@ -11,12 +11,8 @@ builder.Services
     .AddQueryType<Query>()
     .AddMutationType<ProductMutation>(d => d.Name("ProductMutation"));
 
-
-
-
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
-
 
 var app = builder.Build();
 
